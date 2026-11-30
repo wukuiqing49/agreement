@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BizStamp - Privacy Policy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --primary-hover: #1d4ed8;
+            --primary-light: #eff6ff;
+            --text-main: #0f172a;
+            --text-muted: #475569;
+            --text-light: #94a3b8;
+            --bg-page: #f8fafc;
+            --bg-card: #ffffff;
+            --border: #e2e8f0;
+            --border-hover: #cbd5e1;
+            --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+            --shadow-lg: 0 10px 15px -3px rgba(15, 23, 42, 0.05), 0 4px 6px -4px rgba(15, 23, 42, 0.05);
+            --radius-lg: 16px;
+            --radius-md: 12px;
+            --radius-sm: 8px;
+            --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+            --font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --primary: #3b82f6;
+                --primary-hover: #60a5fa;
+                --primary-light: #172554;
+                --text-main: #f8fafc;
+                --text-muted: #cbd5e1;
+                --text-light: #64748b;
+                --bg-page: #0f172a;
+                --bg-card: #1e293b;
+                --border: #334155;
+                --border-hover: #475569;
+            }
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: var(--font-family);
+            background-color: var(--bg-page);
+            color: var(--text-main);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .lang-en [lang="zh"] { display: none !important; }
+        .lang-zh [lang="en"] { display: none !important; }
+
+        .progress-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary), #60a5fa);
+            width: 0%;
+            z-index: 1000;
+            transition: width 0.1s ease;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 900;
+            background-color: rgba(248, 250, 252, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        @media (prefers-color-scheme: dark) {
+            header {
+                background-color: rgba(15, 23, 42, 0.85);
+            }
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 16px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-icon {
+            width: 36px;
+            height: 36px;
+            background-color: var(--primary);
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 20px;
+            box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.2);
+        }
+
+        .logo-text {
+            font-size: 20px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .lang-switch {
+            display: flex;
+            align-items: center;
+            background-color: var(--bg-page);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-md);
+            padding: 4px;
+            cursor: pointer;
+            user-select: none;
+        }
+
+        .lang-switch span {
+            padding: 6px 12px;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--text-muted);
+            border-radius: var(--radius-sm);
+            transition: var(--transition);
+        }
+
+        .lang-switch .active-lang {
+            background-color: var(--primary);
+            color: #ffffff;
+            box-shadow: 0 2px 4px rgba(37, 99, 235, 0.15);
+        }
+
+        .main-container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 24px;
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 40px;
+            align-items: start;
+        }
+
+        @media (max-width: 968px) {
+            .main-container {
+                grid-template-columns: 1fr;
+                margin: 20px auto;
+                gap: 24px;
+            }
+            .sidebar {
+                display: none;
+            }
+        }
+
+        .sidebar {
+            position: sticky;
+            top: 100px;
+            background-color: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 24px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .toc-title {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            color: var(--text-main);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .toc-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .toc-item a {
+            color: var(--text-muted);
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            transition: var(--transition);
+            display: block;
+            border-left: 2px solid transparent;
+            padding-left: 12px;
+        }
+
+        .toc-item a:hover, .toc-item.active a {
+            color: var(--primary);
+            border-left-color: var(--primary);
+        }
+
+        .content-card {
+            background-color: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 48px;
+            min-width: 0;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .content-card table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 16px;
+            margin-bottom: 16px;
+            font-size: 14px;
+            table-layout: fixed;
+        }
+
+        .content-card th,
+        .content-card td {
+            padding: 12px;
+            text-align: left;
+            overflow-wrap: anywhere;
+            word-break: break-word;
+        }
+
+        @media (max-width: 640px) {
+            .content-card {
+                padding: 24px;
+            }
+        }
+
+        .doc-header {
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 24px;
+            margin-bottom: 32px;
+        }
+
+        .doc-badge {
+            display: inline-block;
+            background-color: var(--primary-light);
+            color: var(--primary);
+            padding: 6px 12px;
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .doc-title {
+            font-size: 32px;
+            font-weight: 800;
+            line-height: 1.25;
+            letter-spacing: -0.75px;
+            margin-bottom: 12px;
+        }
+
+        .doc-meta {
+            font-size: 14px;
+            color: var(--text-light);
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        section {
+            margin-bottom: 40px;
+            scroll-margin-top: 100px;
+        }
+
+        section h2 {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            letter-spacing: -0.25px;
+            color: var(--text-main);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        section h2::before {
+            content: "";
+            display: inline-block;
+            width: 4px;
+            height: 18px;
+            background-color: var(--primary);
+            border-radius: 2px;
+        }
+
+        section p {
+            color: var(--text-muted);
+            font-size: 15px;
+            margin-bottom: 16px;
+        }
+
+        section ul, section ol {
+            margin-left: 20px;
+            margin-bottom: 16px;
+            color: var(--text-muted);
+            font-size: 15px;
+        }
+
+        section li {
+            margin-bottom: 8px;
+        }
+
+        .callout-box {
+            background-color: var(--primary-light);
+            border-left: 4px solid var(--primary);
+            border-radius: var(--radius-sm);
+            padding: 16px 20px;
+            margin: 24px 0;
+        }
+
+        .callout-box p {
+            color: var(--text-main);
+            font-weight: 500;
+            margin-bottom: 0;
+            font-size: 14px;
+        }
+
+        .action-panel {
+            display: flex;
+            justify-content: flex-end;
+            gap: 12px;
+            margin-top: 32px;
+            padding-top: 24px;
+            border-top: 1px solid var(--border);
+        }
+
+        .btn-action {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: var(--bg-page);
+            border: 1px solid var(--border);
+            color: var(--text-muted);
+            padding: 8px 16px;
+            border-radius: var(--radius-md);
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .btn-action:hover {
+            border-color: var(--border-hover);
+            color: var(--text-main);
+            background-color: var(--bg-card);
+        }
+
+        .btn-action.btn-primary {
+            background-color: var(--primary);
+            border-color: var(--primary);
+            color: #ffffff;
+        }
+
+        .btn-action.btn-primary:hover {
+            background-color: var(--primary-hover);
+            border-color: var(--primary-hover);
+        }
+
+        footer {
+            max-width: 1200px;
+            margin: 60px auto 40px;
+            padding: 24px 24px 0;
+            border-top: 1px solid var(--border);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 13px;
+            color: var(--text-light);
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        .toast {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background-color: var(--text-main);
+            color: var(--bg-page);
+            padding: 12px 24px;
+            border-radius: var(--radius-md);
+            font-size: 14px;
+            font-weight: 600;
+            box-shadow: var(--shadow-lg);
+            z-index: 1000;
+            transform: translateY(100px);
+            opacity: 0;
+            transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), opacity 0.3s ease;
+        }
+
+        .toast.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        @media print {
+            body { background-color: #ffffff; color: #000000; }
+            header, .sidebar, .action-panel, footer, .progress-bar { display: none !important; }
+            .main-container { grid-template-columns: 1fr; margin: 0; padding: 0; }
+            .content-card { border: none; box-shadow: none; padding: 0; }
+        }
+    </style>
+</head>
+<body class="lang-en">
+
+    <div class="progress-bar" id="progressBar"></div>
+
+    <header>
+        <div class="header-container">
+            <div class="logo-section">
+                <div class="logo-icon">B</div>
+                <div class="logo-text">BizStamp</div>
+            </div>
+
+            <div class="header-actions">
+                <div class="lang-switch" onclick="toggleLanguage()">
+                    <span id="btnEn" class="active-lang">EN</span>
+                    <span id="btnZh">中</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <aside class="sidebar">
+            <h3 class="toc-title">
+                <span lang="en">Sections</span>
+                <span lang="zh">目录导览</span>
+            </h3>
+            <ul class="toc-list" id="privacyToc">
+                <li class="toc-item active"><a href="#p-intro"><span lang="en">1. Introduction</span><span lang="zh">1. 前言与概述</span></a></li>
+                <li class="toc-item"><a href="#p-permissions"><span lang="en">2. Permissions & Local Data</span><span lang="zh">2. 权限与本地数据</span></a></li>
+                <li class="toc-item"><a href="#p-use"><span lang="en">3. How Data Is Used</span><span lang="zh">3. 信息使用方式</span></a></li>
+                <li class="toc-item"><a href="#p-sharing"><span lang="en">4. Sharing & GPS Privacy</span><span lang="zh">4. 分享与定位隐私</span></a></li>
+                <li class="toc-item"><a href="#p-storage"><span lang="en">5. Storage & Deletion</span><span lang="zh">5. 数据安全与删除</span></a></li>
+                <li class="toc-item"><a href="#p-thirdparty"><span lang="en">6. Third-Party Services</span><span lang="zh">6. 第三方服务说明</span></a></li>
+                <li class="toc-item"><a href="#p-children"><span lang="en">7. Children's Privacy</span><span lang="zh">7. 未成年人保护</span></a></li>
+                <li class="toc-item"><a href="#p-contact"><span lang="en">8. Contact Us</span><span lang="zh">8. 联系我们</span></a></li>
+            </ul>
+        </aside>
+
+        <main class="content-card">
+            <div class="doc-header">
+                <span class="doc-badge">
+                    <span lang="en">Privacy Protection</span>
+                    <span lang="zh">隐私安全保护</span>
+                </span>
+                <h1 class="doc-title">
+                    <span lang="en">Privacy Policy</span>
+                    <span lang="zh">用户隐私政策</span>
+                </h1>
+                <div class="doc-meta">
+                    <span><strong>App:</strong> BizStamp (com.wkq.bizstamp)</span>
+                    <span><strong>Developer:</strong> AndroidManTou</span>
+                    <span><strong>Effective Date:</strong> November 30, 2026</span>
+                </div>
+            </div>
+
+            <div class="doc-body">
+                <section id="p-intro">
+                    <h2>
+                        <span lang="en">1. Introduction</span>
+                        <span lang="zh">1. 前言与概述</span>
+                    </h2>
+                    <p lang="en">Welcome to BizStamp. BizStamp is an Android branded watermark camera application developed by AndroidManTou for independent tradespeople, small businesses, and field service professionals. This Privacy Policy explains how BizStamp handles permissions and on-device data when you capture, watermark, organize, and export work photos.</p>
+                    <p lang="zh">欢迎使用 BizStamp（品牌水印相机）。BizStamp 是由 AndroidManTou 开发的 Android 应用，面向个体商家、小微企业和上门服务人员，用于拍摄并输出带品牌水印的工作照片。本隐私政策说明应用在拍摄、添加水印、管理相册及导出文件时如何处理权限与本地数据。</p>
+
+                    <div class="callout-box">
+                        <p lang="en"><strong>Local-First & No Cloud Account:</strong> BizStamp works offline on your device without requiring registration or login. Your brand profile, logos, QR codes, original photos, watermarked images, and exported ZIP/PDF files remain stored locally on your device. We do not collect, upload, or sell your personal data to our servers.</p>
+                        <p lang="zh"><strong>本地优先、无需账号：</strong>BizStamp 为单人本地离线工具，无需注册或登录账号。您的品牌资料、Logo、二维码、拍摄原图、水印成片以及导出的 ZIP/PDF 文件均仅保存在您的设备本地。我们不会将您的个人数据或照片上传至开发者服务器，也不会出售您的数据。</p>
+                    </div>
+                </section>
+
+                <section id="p-permissions">
+                    <h2>
+                        <span lang="en">2. Permissions & Local Data</span>
+                        <span lang="zh">2. 权限与本地数据</span>
+                    </h2>
+                    <p lang="en">BizStamp requests Android permissions strictly on demand for the specific features you choose to use:</p>
+                    <p lang="zh">BizStamp 仅在您使用对应功能时按需申请以下系统权限：</p>
+                    <table>
+                        <thead>
+                            <tr style="background-color: var(--bg-page); border-bottom: 2px solid var(--border);">
+                                <th><span lang="en">Permission / Data</span><span lang="zh">权限 / 数据</span></th>
+                                <th><span lang="en">Purpose</span><span lang="zh">使用目的</span></th>
+                                <th><span lang="en">Storage Location</span><span lang="zh">存储位置</span></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr style="border-bottom: 1px solid var(--border);">
+                                <td><strong>Camera</strong><br><span lang="zh">相机权限</span></td>
+                                <td><span lang="en">Live viewfinder preview and capturing work photos with watermark overlays.</span><span lang="zh">用于取景预览并拍摄带水印的工作照片。</span></td>
+                                <td><span lang="en">On-device only</span><span lang="zh">仅限本机</span></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--border);">
+                                <td><strong>Foreground Location (Optional)</strong><br><span lang="zh">前台定位（可选）</span></td>
+                                <td><span lang="en">Requested only when location watermark fields are enabled, to resolve nearby place names or coordinates for work photo stamps. You may decline location permission and still use Company or Ad templates.</span><span lang="zh">仅在开启定位水印字段时按需申请，用于显示附近地名或坐标。拒绝定位后仍可正常使用公司和广告模板拍摄。</span></td>
+                                <td><span lang="en">On-device only</span><span lang="zh">仅限本机</span></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--border);">
+                                <td><strong>Brand Profile & Assets</strong><br><span lang="zh">品牌资料与素材</span></td>
+                                <td><span lang="en">Company name, logo, phone number, tagline, brand color, and QR code configured by you for watermark templates.</span><span lang="zh">您主动填写的公司名称、Logo、电话、服务短句、品牌色和二维码，用于生成水印模板。</span></td>
+                                <td><span lang="en">App private sandbox</span><span lang="zh">应用私有沙盒</span></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid var(--border);">
+                                <td><strong>Local Network (Optional)</strong><br><span lang="zh">局域网访问（可选）</span></td>
+                                <td><span lang="en">Used only when you manually open the local LAN file transfer feature to send exported photos or files directly to another device on the same Wi-Fi network.</span><span lang="zh">仅在您手动使用局域网快传功能时，用于在同局域网设备间点对点传输导出的照片或文件，不经过外部服务器。</span></td>
+                                <td><span lang="en">Local LAN only</span><span lang="zh">仅限局域网内</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <section id="p-use">
+                    <h2>
+                        <span lang="en">3. How Data Is Used</span>
+                        <span lang="zh">3. 信息使用方式</span>
+                    </h2>
+                    <ol>
+                        <li lang="en"><strong>Watermark Rendering & Photo Management:</strong> Rendering live previews, compositing original and watermarked photos, preserving historical template snapshots, and allowing you to re-render from originals.</li>
+                        <li lang="zh"><strong>水印合成与相册管理：</strong>用于取景预览、合成原图与水印成片、保留拍摄时的品牌版本快照，以及从原图切换模板重新生成。</li>
+                        <li lang="en"><strong>Export & Delivery:</strong> Compressing selected photos, packaging ZIP archives, and generating PDF reports with company headers locally on your device.</li>
+                        <li lang="zh"><strong>文件导出与交付：</strong>在本地完成图片压缩、ZIP 打包及带公司页眉的 PDF 报告生成。</li>
+                        <li lang="en"><strong>User-Initiated Feedback:</strong> If you use the Feedback screen, your text, optional attachment, and optional basic diagnostics (device model, Android version, app version) are shared solely through the system share app you choose.</li>
+                        <li lang="zh"><strong>用户主动反馈：</strong>当您使用意见反馈页面时，表单内容、可选附件及可选基础诊断信息（设备型号、系统版本、应用版本）仅在您确认后通过您选择的系统分享应用发送。</li>
+                    </ol>
+                </section>
+
+                <section id="p-sharing">
+                    <h2>
+                        <span lang="en">4. Sharing & GPS Privacy</span>
+                        <span lang="zh">4. 分享与定位隐私</span>
+                    </h2>
+                    <p lang="en">BizStamp includes privacy protections for sharing work photos publicly:</p>
+                    <p lang="zh">BizStamp 针对公开分享工作照片提供了定位隐私保护：</p>
+                    <ul>
+                        <li lang="en">When creating public-sharing copies or using Ad templates, precise location fields are hidden by default and embedded GPS EXIF metadata is stripped from the exported image file.</li>
+                        <li lang="zh">在导出公开分享版本或使用广告模板时，默认隐藏精确地址字段并移除输出图片文件中的 GPS 元数据。</li>
+                        <li lang="en">Please still review visible notes, addresses, or brand text before sharing photos publicly. Original photos stored in your local workspace remain unchanged unless you delete them.</li>
+                        <li lang="zh">公开分享前，仍建议您检查备注或品牌文字中是否包含敏感地址信息。本地保留的原图不会因公开导出而被修改。</li>
+                    </ul>
+                </section>
+
+                <section id="p-storage">
+                    <h2>
+                        <span lang="en">5. Storage & Deletion</span>
+                        <span lang="zh">5. 数据安全与删除</span>
+                    </h2>
+                    <ul>
+                        <li lang="en">All in-app databases, brand settings, templates, and private files are stored in Android's app private sandbox directory, protected by the operating system.</li>
+                        <li lang="zh">应用内的数据库、品牌设置、自定义模板及私有文件均保存在 Android 应用私有沙盒目录中，受操作系统隔离保护。</li>
+                        <li lang="en">You can delete individual photos or brand assets inside the app, or remove all local data at any time by clearing app storage in Android Settings or uninstalling BizStamp. See our <a href="./bizstamp_account_deletion.html" style="color: var(--primary);">Account & Data Deletion Policy</a> for step-by-step instructions.</li>
+                        <li lang="zh">您可随时在应用内删除照片或素材，或通过系统“清除存储空间”或卸载应用彻底删除全部本地数据。具体步骤请参阅 <a href="./bizstamp_account_deletion.html" style="color: var(--primary);">账号与数据注销协议</a>。</li>
+                    </ul>
+                </section>
+
+                <section id="p-thirdparty">
+                    <h2>
+                        <span lang="en">6. Third-Party Services</span>
+                        <span lang="zh">6. 第三方服务说明</span>
+                    </h2>
+                    <p lang="en">The current version of BizStamp does not integrate third-party advertising SDKs, behavioral analytics SDKs, or cloud account services. System-level location services (such as Android Location Manager / Google Play Services Location) are used only when you grant foreground location permission to obtain coordinates on-device.</p>
+                    <p lang="zh">当前版本的 BizStamp 未集成第三方广告 SDK、行为统计 SDK 或云端账号服务。仅在您主动授予前台定位权限时，调用系统定位服务在本地获取坐标。</p>
+                </section>
+
+                <section id="p-children">
+                    <h2>
+                        <span lang="en">7. Children's Privacy</span>
+                        <span lang="zh">7. 未成年人保护</span>
+                    </h2>
+                    <p lang="en">BizStamp is designed for adult business owners and field service workers. We do not knowingly collect personal information from children under the age of 13. If you believe any information has been provided inadvertently, please contact us immediately.</p>
+                    <p lang="zh">BizStamp 面向成年商家与现场服务从业人员，不会主动收集 13 岁以下未成年人的个人信息。如有相关疑问，请通过下方方式联系我们。</p>
+                </section>
+
+                <section id="p-contact">
+                    <h2>
+                        <span lang="en">8. Contact Us</span>
+                        <span lang="zh">8. 联系我们</span>
+                    </h2>
+                    <p lang="en">If you have any questions or requests regarding this Privacy Policy, please contact AndroidManTou at:</p>
+                    <p lang="zh">如您对本隐私政策有任何疑问或建议，请通过以下方式联系开发者 AndroidManTou：</p>
+                    <p><strong>Email / 邮箱:</strong> <a href="mailto:wukuiqing@gmail.com" style="color: var(--primary); text-decoration: none;">wukuiqing@gmail.com</a></p>
+                </section>
+            </div>
+
+            <div class="action-panel">
+                <button class="btn-action" onclick="window.print()">
+                    <span lang="en">Print Policy</span>
+                    <span lang="zh">打印政策</span>
+                </button>
+                <button class="btn-action btn-primary" onclick="copyDocument()">
+                    <span lang="en">Copy Text</span>
+                    <span lang="zh">复制协议文本</span>
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <div class="footer-left">
+            <span>© 2026 AndroidManTou · BizStamp. All rights reserved.</span>
+        </div>
+        <div class="footer-right">
+            <span lang="en">Bilingual Legal Document V1.0</span>
+            <span lang="zh">双语法务文件 V1.0</span>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast">
+        <span lang="en">Copied to clipboard successfully!</span>
+        <span lang="zh">协议内容已成功复制到剪贴板！</span>
+    </div>
+
+    <script>
+        function toggleLanguage() {
+            const body = document.body;
+            const btnEn = document.getElementById('btnEn');
+            const btnZh = document.getElementById('btnZh');
+
+            if (body.classList.contains('lang-en')) {
+                body.classList.remove('lang-en');
+                body.classList.add('lang-zh');
+                btnEn.classList.remove('active-lang');
+                btnZh.classList.add('active-lang');
+            } else {
+                body.classList.remove('lang-zh');
+                body.classList.add('lang-en');
+                btnZh.classList.remove('active-lang');
+                btnEn.classList.add('active-lang');
+            }
+        }
+
+        window.addEventListener('scroll', () => {
+            const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = height > 0 ? (winScroll / height) * 100 : 0;
+            document.getElementById("progressBar").style.width = scrolled + "%";
+            updateTOCState();
+        });
+
+        function updateTOCState() {
+            const sections = document.querySelectorAll('.doc-body section');
+            const tocItems = document.querySelectorAll('#privacyToc .toc-item');
+            let currentActiveId = "";
+            const scrollPos = window.scrollY || document.documentElement.scrollTop;
+
+            sections.forEach(section => {
+                if (section.offsetTop - 120 <= scrollPos) {
+                    currentActiveId = section.getAttribute('id');
+                }
+            });
+
+            if (currentActiveId) {
+                tocItems.forEach(item => {
+                    item.classList.remove('active');
+                    const link = item.querySelector('a');
+                    if (link.getAttribute('href') === '#' + currentActiveId) {
+                        item.classList.add('active');
+                    }
+                });
+            }
+        }
+
+        function copyDocument() {
+            const element = document.querySelector('.doc-body');
+            let textToCopy = "";
+            const isZh = document.body.classList.contains('lang-zh');
+
+            const nodes = element.querySelectorAll('h2, p, li, td');
+            nodes.forEach(node => {
+                const nodeLang = node.getAttribute('lang');
+                if (isZh) {
+                    if (nodeLang !== 'en') textToCopy += node.innerText + "\n";
+                } else {
+                    if (nodeLang !== 'zh') textToCopy += node.innerText + "\n";
+                }
+                if (node.tagName.toLowerCase() === 'h2') textToCopy += "\n";
+            });
+
+            navigator.clipboard.writeText(textToCopy).then(() => {
+                const toast = document.getElementById('toast');
+                toast.classList.add('show');
+                setTimeout(() => toast.classList.remove('show'), 3000);
+            }).catch(err => console.error('Failed to copy:', err));
+        }
+    </script>
+</body>
+</html>
