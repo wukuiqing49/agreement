@@ -586,8 +586,14 @@
                         <span lang="en">6. Third-Party Services</span>
                         <span lang="zh">6. 第三方服务说明</span>
                     </h2>
-                    <p lang="en">The current version of BizStamp does not integrate third-party advertising SDKs, behavioral analytics SDKs, or cloud account services. System-level location services (such as Android Location Manager / Google Play Services Location) are used only when you grant foreground location permission to obtain coordinates on-device.</p>
-                    <p lang="zh">当前版本的 BizStamp 未集成第三方广告 SDK、行为统计 SDK 或云端账号服务。仅在您主动授予前台定位权限时，调用系统定位服务在本地获取坐标。</p>
+                    <p lang="en">BizStamp does not integrate third-party advertising SDKs or cloud account services. The following platform services are used only when applicable:</p>
+                    <p lang="zh">BizStamp 未集成第三方广告 SDK 或云端账号服务，仅在对应场景下使用以下平台服务：</p>
+                    <ul>
+                        <li lang="en"><strong>Google Play Billing (Optional Pro Upgrade):</strong> Optional Pro subscriptions and one-time lifetime purchases are processed solely by Google Play subject to <a href="https://policies.google.com/privacy" target="_blank" style="color: var(--primary);">Google's Privacy Policy</a>. We do not receive your payment card details.</li>
+                        <li lang="zh"><strong>Google Play 结算（可选专业版升级）：</strong>可选的 Pro 订阅与终身买断购买完全通过 Google Play 结算框架处理，遵循 <a href="https://policies.google.com/privacy" target="_blank" style="color: var(--primary);">Google 隐私政策</a>，我们不会获取您的银行卡或支付账号详情。</li>
+                        <li lang="en"><strong>System Location Services (Optional):</strong> Android Location Manager / Google Play Services Location is used only when you explicitly grant foreground location permission to obtain coordinates on-device.</li>
+                        <li lang="zh"><strong>系统定位服务（可选）：</strong>仅在您主动授予前台定位权限时，调用系统定位服务在本地获取坐标。</li>
+                    </ul>
                 </section>
 
                 <section id="p-children">
