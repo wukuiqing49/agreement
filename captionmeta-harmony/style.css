@@ -1,0 +1,33 @@
+*{box-sizing:border-box}
+:root{color-scheme:light dark;--paper:#f7f8fa;--ink:#172339;--muted:#526079;--line:#d6dce5;--link:#1159b8;--card:#fff;--soft:#e6effc}
+@media(prefers-color-scheme:dark){:root{--paper:#10151d;--ink:#e7edf7;--muted:#afbcd1;--line:#344057;--link:#95bfff;--card:#182131;--soft:#1c304e}}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.82 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;overflow-wrap:anywhere}
+header,footer,main{max-width:854px;margin:auto;padding:0 24px}
+header,footer,.brand,.item{display:flex;align-items:center;gap:12px}
+header,footer{justify-content:space-between}
+header{height:82px;border-bottom:1px solid var(--line)}
+.brand{font-size:19px;letter-spacing:-.6px;color:var(--ink);font-weight:750}
+svg{color:var(--link)}
+a{color:var(--link);text-underline-offset:4px}
+.brand,.item,.lang{text-decoration:none}
+a:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.lang{padding:9px 14px;border:1px solid var(--line);border-radius:24px;font-size:14px}
+main{padding-top:46px;padding-bottom:38px}
+.tag,small,footer,.meta{font-size:14px;color:var(--muted)}
+.tag{font-weight:650;letter-spacing:1px;color:var(--link)}
+h1{font-size:clamp(28px,5vw,43px);line-height:1.28;margin:14px 0;letter-spacing:-.035em}
+h2{font-size:21px;line-height:1.5;margin:0 0 8px}
+p{margin:6px 0 0}
+.intro{font-size:18px;margin:20px 0 28px}
+section{padding:25px 0;border-top:1px solid var(--line)}
+nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.item{border:1px solid var(--line);background:var(--card);border-radius:15px;padding:20px;color:var(--ink);line-height:1.5}
+.item:hover,.lang:hover{border-color:var(--link);background:var(--soft)}
+.item b{font-size:17px}
+small{display:block;margin-top:5px}
+.item:after{content:"→";margin-left:auto;color:var(--link);font-size:20px}
+aside{padding:18px 22px;background:var(--soft);border-radius:14px;margin:22px 0}
+aside a{display:inline-block;padding:6px 18px 6px 0}
+footer{padding-top:24px;padding-bottom:48px;flex-wrap:wrap;border-top:1px solid var(--line)}
+@media(max-width:650px){header,main,footer{padding-inline:18px}nav{grid-template-columns:1fr}header{height:68px}main{padding-top:29px}.item{padding:16px}section{padding:20px 0}}
+@media print{.lang,aside{display:none}body{background:white;color:black}section{break-inside:avoid}}
